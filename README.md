@@ -212,6 +212,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Web content access and automation capabilities. Enables searching, scraping, and processing web content in AI-friendly formats.
 
+- <img src="https://cdn.simpleicons.org/cloudflareworkers/F38020" height="14"/> [AgentScrape](https://github.com/hshintelligence/agent-scrape) - Pay-per-call web scraping for AI agents via the x402 protocol on Base USDC. Six tools (scrape, extract with Groq+Llama 4, screenshot, metadata, session, workflow). No signup, no API keys. Remote MCP at [agent-scrape.healingsunhaven.workers.dev/mcp](https://agent-scrape.healingsunhaven.workers.dev/mcp).
 - <img src="https://cdn.simpleicons.org/puppeteer/00D8A2" height="14"/> [Puppeteer](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer) - Browser automation for web scraping and interaction
 - <img src="https://cdn.simpleicons.org/brave/FB542B" height="14"/> [Brave Search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) - Web search capabilities using Brave's Search API
 - <img src="https://github.com/user-attachments/assets/5d9346e8-7821-4202-80cd-25e0678d3400" height="14"/> [Bright Data](https://github.com/luminati-io/brightdata-mcp) - Discover, extract, and interact with the web - one interface powering automated access across the public internet.
